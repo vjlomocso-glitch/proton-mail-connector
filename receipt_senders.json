@@ -1,0 +1,24 @@
+{
+  "_comment": "Known receipt senders. 'match' entries are substrings compared against the From header (direct mail) and, for forwarded mail, against the message text. Edit freely.",
+  "senders": [
+    {
+      "name": "Grab",
+      "match": [
+        "grab.com"
+      ]
+    },
+    {
+      "name": "BPI",
+      "match": [
+        "bpi.com.ph"
+      ]
+    },
+    {
+      "name": "Philippine Airlines",
+      "match": [
+        "philippineairlines.com",
+        "pal.com.ph"
+      ]
+    }
+  ]
+}
